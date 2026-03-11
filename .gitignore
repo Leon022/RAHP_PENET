@@ -1,5 +1,5 @@
-build/
-checkpoints/
-datasets/
-docker/
-maskrcnn_benchmark.egg-info/
+/build/
+/checkpoints/
+/datasets/
+/docker/
+/maskrcnn_benchmark.egg-info/
